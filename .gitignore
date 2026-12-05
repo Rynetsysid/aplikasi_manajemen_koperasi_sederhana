@@ -1,0 +1,9 @@
+# Delphi 7 build & backup files
+*.dcu
+*.ddp
+*.exe
+*.~*
+*.local
+*.identcache
+__history/
+__recovery/
